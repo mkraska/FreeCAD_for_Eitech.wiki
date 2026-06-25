@@ -4,10 +4,10 @@
 
 [Eitech C301 Lorry, pimped](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/Fahrzeug-Assembly.xhtml)
 
-Linke Maustaste: Drehen
-Mittlere Taste: Verschieben
-Rechte Maustaste: Zoomen
+* Linke Maustaste: Drehen
+* Mittlere Taste: Verschieben
+* Rechte Maustaste: Zoomen
  
-Left mouse button: Rotate
-Middle mouse button: Pan
-Right mouse button: Zoom
+* Left mouse button: Rotate
+* Middle mouse button: Pan
+* Right mouse button: Zoom
