@@ -2,9 +2,12 @@
 
 [Tractor C12 GDR legacy](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/Traktor.xhtml)
 
-[Eitech C301 Lorry, pimped](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/Fahrzeug-Assembly.xhtml))
+[Eitech C301 Lorry, pimped](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/Fahrzeug-Assembly.xhtml)
 
-Ladezeit ca 5 Sekunden.
 Linke Maustaste: Drehen
 Mittlere Taste: Verschieben
 Rechte Maustaste: Zoomen
+ 
+Left mouse button: Rotate
+Middle mouse button: Pan
+Right mouse button: Zoom
