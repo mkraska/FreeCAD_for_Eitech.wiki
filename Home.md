@@ -1,6 +1,8 @@
 [Crane C18 alternative model](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/Zusammenbau_Seilmakro.xhtml)  
 
-[Tractor C12 GDR legacy](https://mkraska.github.io/FreeCAD_for_Eitech/blob/main/Models/Construction%20C12%20Tractor/Traktor.xhtml)
+[Tractor C12 GDR legacy](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/Traktor.xhtml)
+
+[Eitech C301 Lorry, pimped](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/Fahrzeug-Assembly.xhtml))
 
 Ladezeit ca 5 Sekunden.
 Linke Maustaste: Drehen
