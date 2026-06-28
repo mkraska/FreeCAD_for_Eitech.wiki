@@ -1,4 +1,4 @@
-### Inserting Bolts. 
+## Inserting Bolts. 
 
 Every bolt has a `LCS_bolt` It is attached to the lower surface of the head and its x direction points in axial direction towards the thread.
 
@@ -9,5 +9,8 @@ Inserting a bolt means to establish a fixed joint with reference 1 being a circu
 <img width="614" height="292" alt="grafik" src="https://github.com/user-attachments/assets/63ddef7c-b350-4580-9c51-b311eb3312ff" />
 
 The bolt is to be inserted such that the thread points toward the inside of the counterpart. For this we find the attached cylindrical face of the hole and compute its center of gravity. The scalar product between LCS_bolt.x and the vector from the perimeter center to the cog tells whether the joint should be flipped or not.
+
+## Inserting Nuts
+
 
 
