@@ -11,3 +11,6 @@
 * Left mouse button: Rotate
 * Middle mouse button: Pan
 * Right mouse button: Zoom
+
+[[Inserting Nuts and Bolts]]
+
