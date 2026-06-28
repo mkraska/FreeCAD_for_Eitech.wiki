@@ -12,5 +12,14 @@ The bolt is to be inserted such that the thread points toward the inside of the 
 
 ## Inserting Nuts
 
+Nuts require two selections. 
+
+1. A circular edge or a circular face identifying the end of the part onto that the nut is to be placed.
+2. A planar face to define the final placement of the nut. 
+
+The nut is placed at the intersection between the axis of the threaded part and the attachment surface.
+
+
+
 
 
