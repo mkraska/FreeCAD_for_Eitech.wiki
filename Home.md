@@ -12,7 +12,7 @@
 * Middle mouse button: Pan
 * Right mouse button: Zoom
 
-[[Defining Parts]]
+[[Defining Parts]], [[Bending of parts]]
 
 [[Creating Assemblies]]
 
