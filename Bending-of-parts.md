@@ -8,7 +8,7 @@ This part has two bends (4mm radius and 5° angle). This results in an offset of
 - Create a separate part file.
 - Copy the undeformed part from the Library file.
 - Create bends
- - Select a face and create a sketch with the bending line
- - Select the sketch and the face
- - Apply the bending tool and set radius and angle in the dialog
+  - Select a face and create a sketch with the bending line
+  - Select the sketch and the face
+  - Apply the bending tool and set radius and angle in the dialog
  
