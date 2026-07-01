@@ -39,6 +39,11 @@ Insert a nut:
 
 If Zufall is checked, then the nuts and bolts are inserted with a random rotation.
 
+The three buttons in the lower row are
+ - Flip: Flips the bolt or nut (in case the orientation was not correctly determined automatically)
+ - Edit: Opens the settings dialog for the most recently inserted joint. Good for adjusting offsets
+ - Undo: Remove the recently inserted part and joint. Note that inserting parts and joints in the dialog is not registered in the global history.
+
 
 
 
