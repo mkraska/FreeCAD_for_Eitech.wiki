@@ -12,8 +12,6 @@ So, the length of the bolt can be determined from the position of the LCS in the
 
 Inserting a bolt means to establish a fixed joint with reference 1 being a circular arc (perimeter of the hole) and reference 2 being the attachment edge of the LCS in the bolt. The angular offset is modified in order to have random orientations of the bolt heads.
 
-<img width="614" height="292" alt="grafik" src="https://github.com/user-attachments/assets/63ddef7c-b350-4580-9c51-b311eb3312ff" />
-
 The bolt is to be inserted such that the thread points toward the inside of the counterpart. For this we find the attached cylindrical face of the hole and compute its center of gravity. The scalar product between LCS_bolt.x and the vector from the perimeter center to the cog tells whether the joint should be flipped or not.
 
 ## Inserting Nuts
@@ -25,6 +23,21 @@ Nuts require two selections.
 
 The nut is placed at the intersection between the axis of the threaded part and the attachment surface.
 
+## The Nuts and Bolts Dialog
+
+<img width="783" height="263" alt="grafik" src="https://github.com/user-attachments/assets/e67d3868-f8ac-4ad8-8b71-71fff6181438" />
+
+Insert a bolt:
+
+- Select a circular edge
+- Press the appropriate button
+
+Insert a nut:
+
+- Select a circular edge or a circular face
+- Press the nut button
+
+If Zufall is checked, then the nuts and bolts are inserted with a random rotation.
 
 
 
