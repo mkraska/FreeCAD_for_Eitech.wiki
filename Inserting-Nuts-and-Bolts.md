@@ -35,7 +35,9 @@ Insert a bolt:
 Insert a nut:
 
 - Select a circular edge or a circular face
-- Press the nut button
+- Press the nut button. The nut is positioned at the selected position.
+- Select the attachment face, where the nut has to go.
+- The nut position is adjusted automatically.
 
 If Zufall is checked, then the nuts and bolts are inserted with a random rotation.
 
