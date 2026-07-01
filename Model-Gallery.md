@@ -2,7 +2,7 @@
 
 ### GDR Legacy Sets
 
-- [C07 Truck](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/Auflieger-Assembly.xhtml)
+- [C07 Truck](https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C07%20Truck/Auflieger-Assembly.xhtml)
 - [C12 Tractor](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/Traktor.xhtml)
 
 ### Contemporary Eitech Sets
