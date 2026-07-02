@@ -3,6 +3,10 @@ There is a macro `paint.py` which assigns standard colors to parts. For backgrou
 - If the color is assigned to a body in a library file (PartDesign parts), then this sets the standard color for this parts and any instances in assemblies initially have this color.
 - If the color is assigned to a link (part instance) in an assembly, the default color is overridden.
 
+This avoids the need to provide separate library parts for color variants. Each part has a default color, that you can change in the assembly.
+
+As of FreeCAD 1.1.1 this override is stored in the file but not respected upon re-opening of the file. This is fixed in 26.3.0dev. For the time being, the macro `refresh_colors.py` re-activates the override after loading the file.
+
 <img width="983" height="711" alt="grafik" src="https://github.com/user-attachments/assets/5a4c15cc-b9a1-4f4d-993e-5b4a77535753" />
 
 The macro provides a dialog with the following colors:
