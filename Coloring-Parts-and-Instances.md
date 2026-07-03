@@ -11,17 +11,23 @@ As of FreeCAD 1.1.1 this override is stored in the file but not respected upon r
 
 The macro provides a dialog with the following colors:
 
-#### Row 1 – Rubber/Plastic (Shininess 0.05–1.0)
-| Name        | Diffuse (R,G,B)       | Hint                                                                 |
-|-------------|------------------------|-----------------------------------------------------------------------|
-| Black       | (0.228, 0.228, 0.228) | Lightened for better edge visibility                                  |
-| Red         | (0.792, 0.148, 0.148) |                                                                         |
-| Orange      | (1.000, 0.506, 0.008) | Shininess=1.0, warm-orange specular – prevents a yellowish tint       |
-| Yellow      | (0.784, 0.659, 0.000) |                                                                         |
-| Beige (C13) | (0.992, 0.729, 0.004) | From HTML `#fdba01`; only occurs in box C13; treated like Yellow (matte, Shininess 0.05), values derived analogously to Yellow |
-| Blue        | (0.004, 0.329, 0.635) |                                                                         |
-| Grey        | (0.678, 0.710, 0.741) | Plastic grey                                                           |
-| White       | (1.000, 0.984, 0.941) | Slightly off-white                                                     |
+### Materials
+
+#### Row 1 – Rubber/Plastic
+As of July 2026, a unified generic profile is used for **all** colors:
+`Specular=(0.60,0.60,0.60)`, `Ambient=(0.30,0.30,0.30)`, `Shininess=0.25`.
+Only `Diffuse` differs per color (see "Known FreeCAD issue" note below for why).
+
+| Name        | Diffuse (R,G,B)       | Hint                                                    |
+|-------------|------------------------|----------------------------------------------------------|
+| Black       | (0.228, 0.228, 0.228) | Lightened for better edge visibility                      |
+| Red         | (0.792, 0.148, 0.148) |                                                             |
+| Orange      | (1.000, 0.506, 0.008) |      |
+| Yellow      | (0.784, 0.659, 0.000) |                                                             |
+| Beige (C13) | (0.992, 0.729, 0.004) | From HTML `#fdba01`; only occurs in box C13                |
+| Blue        | (0.004, 0.329, 0.635) |                                                             |
+| Grey        | (0.678, 0.710, 0.741) | Plastic grey                                                |
+| White       | (1.000, 0.984, 0.941) | Slightly off-white                                          |
 
 #### Row 2 – Metal + Standard Reset (Shininess 0.90)
 Based on the FreeCAD default material: Diffuse (173,181,189), Ambient (85,85,85),
