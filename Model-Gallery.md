@@ -1,4 +1,12 @@
+For each model we provide a link to an interactive X3D model, which can be displayed with most decent browsers. The thumbnails point to static screenshots.
+Note that due to a FreeCAD bug the colors in X3D export aren't correct.
+
+Navigation in the interactive models:
  
+* Left mouse button: Rotate
+* Middle mouse button: Pan
+* Right mouse button: Zoom
+
 
 ### GDR Legacy Sets
 - [C07 Truck](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/Auflieger-Assembly.xhtml)
@@ -51,11 +59,3 @@
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2002_27_55-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2002_27_55-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-04%2016_50_26-Fahrzeug%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-04%2016_50_26-Fahrzeug%20_%201_.png" height="120"></a>
 
-### Interactive 3D Models (WebGL/X3D)
-* Linke Maustaste: Drehen
-* Mittlere Taste: Verschieben
-* Rechte Maustaste: Zoomen
- 
-* Left mouse button: Rotate
-* Middle mouse button: Pan
-* Right mouse button: Zoom
