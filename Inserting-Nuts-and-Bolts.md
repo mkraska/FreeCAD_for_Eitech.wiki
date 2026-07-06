@@ -14,6 +14,12 @@ Inserting a bolt means to establish a fixed joint with reference 1 being a circu
 
 The bolt is to be inserted such that the thread points toward the inside of the counterpart. For this we find the attached cylindrical face of the hole and compute its center of gravity. The scalar product between LCS_bolt.x and the vector from the perimeter center to the cog tells whether the joint should be flipped or not.
 
+Grub Screws have their origin at the head (the slotted end), so that the LCS sits at the origin and it cannot be used to determine the threaded length of the screw.
+
+## Inserting Bolts and Grub Screws in Nonplanar Parts
+
+In such cases there is no circular edge to select. In this cases, select the cylindrical hole for the screw. The insert point is selected such that the tip of the screw touches an adjacent inner face (e.g. the hole for the shaft in a hub).
+
 ## Inserting Nuts
 
 Nuts require two selections. 
@@ -22,6 +28,11 @@ Nuts require two selections.
 2. A planar face to define the final placement of the nut. 
 
 The nut is placed at the intersection between the axis of the threaded part and the attachment surface.
+
+
+
+
+
 
 ## The Nuts and Bolts Dialog
 
