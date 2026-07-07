@@ -21,9 +21,9 @@ Only `Diffuse` differs per color (see "Known FreeCAD issue" note below for why).
 | Name        | Diffuse (R,G,B)       | Hint                                                    |
 |-------------|------------------------|----------------------------------------------------------|
 | Black       | (0.228, 0.228, 0.228) | Lightened for better edge visibility                      |
-| Red         | (0.792, 0.148, 0.148) |                                                             |
+| Red         | (1.000, 0.000, 0.000) |                                                             |
 | Orange      | (1.000, 0.506, 0.008) |      |
-| Yellow      | (0.784, 0.659, 0.000) |                                                             |
+| Yellow      | (1.000, 1.000, 0.000) |                                                             |
 | Beige (C13) | (0.992, 0.729, 0.004) | From HTML `#fdba01`; only occurs in box C13                |
 | Blue        | (0.004, 0.329, 0.635) |                                                             |
 | Grey        | (0.678, 0.710, 0.741) | Plastic grey                                                |
