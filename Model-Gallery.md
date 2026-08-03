@@ -36,6 +36,17 @@ Navigation in the interactive models:
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" height="120"></a>
 
+- [Orsta Modelltechnik: Pneumatic Excavator (freestyle)](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20gestreckt.xhtml)  with Märklin and Plasticon parts (The colors in the X3D-model are incorrect due to a FreeCAD bug).
+
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_58_56-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_58_56-Greenshot.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_01_30-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_01_30-Greenshot.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_07_17-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_07_17-Greenshot.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" height="120"></a>
+
+
 ### Contemporary Eitech Sets
 - [C18 Caterpillar cranes, alternative model without extra parts (except for the hook)](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/Zusammenbau_Seilmakro.xhtml)
 
