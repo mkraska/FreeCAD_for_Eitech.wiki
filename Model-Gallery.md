@@ -18,7 +18,7 @@ Navigation in the interactive models:
 
 - [C12 Tractor](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/Traktor.xhtml)
 
-[C12](<iframe width="640" height="480" style="border:1px solid #eeeeee;" src="https://3dviewer.net/embed.html#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C12%20Tractor/Traktor%20mit%20Anh%C3%A4nger.glb$camera=-0.07520,0.40365,0.42026,0.19815,0.03919,-0.12644,0.00000,1.00000,0.00000,45.00000$projectionmode=perspective$envsettings=ice_river,off$backgroundcolor=255,255,255,255$defaultcolor=200,200,200$defaultlinecolor=100,100,100$edgesettings=on,0,0,0,60"></iframe>)
+[C12](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C12%20Tractor/Traktor%20mit%20Anh%C3%A4nger.glb)
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_45_55-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_45_55-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_47_38-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_47_38-Traktor%20_%201_.png" height="120"></a>
