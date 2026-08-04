@@ -25,6 +25,14 @@ Features of viewers:
   - Cutting planes
   - Display of surface edges (some viewers can't do that). Some viewers offer suppression of edge below a certain surface angle.
   - Ambient occlusion 
+  - Exploded view of assemblies
+
+| Feature | CAD assistant | Open 3D viewer | Autodesk Viewer | eDrawings | 3Dviewer.net |
+|---------|---------      |---------       |---------        | --------- |    --------- | 
+| App     | local         | local          | web             | web       | web          |
+| Data    | local         | local          | web             | web       | web          |
+| Mandatory registration | no   |no        | yes             | yes       | no           |           
+| glb     | OK            | OK             | OK              | OK        | OK           |
 
 #### Autodesk Viewer 
 
@@ -36,7 +44,7 @@ Screenshot from Autodesk Viewer with edge rendering and ambient occlusion (STEP 
 
 #### eDrawings (Dassault)
 
-[eDrawings](https://www.edrawingsviewer.com/) is a local application provided by Dassault. It requires registration. It can display STEP and STL
+[eDrawings](https://www.edrawingsviewer.com/) is a local application provided by Dassault. It requires registration. It can display STEP and STL.
 
 #### CAD Assistant
 
@@ -46,10 +54,16 @@ Screenshot from CAD Assistant in view mode "Shaded with Edges" (glb file):
 
 <img width="500" height="420" alt="grafik" src="https://github.com/user-attachments/assets/ef7b041f-4c50-4b81-92f1-6a8e205a24eb" />
 
+#### Online 3D Viewer (3dviewer.net)
 
-| Feature | CAD assistant | Open 3D viewer | Autodesk Viewer | eDrawings | 
-|---------|---------      |---------       |---------        | --------- | 
-| glb     | OK            | OK             | OK              | OK        |     
+[Online 3D viewer](https://3dviewer.net/) can be used without any registration. It can open files from urls.
+It displays glb files. Instance colors aren't respected. Advisable settings: 
+ - Free orbit (not restricted to fixed z direction)
+ - Show edges (set threshold to 60°)
+
+<img width="500"  alt="grafik" src="https://github.com/user-attachments/assets/687f6d00-ce7e-41f4-b79f-8748a19d5f73" />
+
+    
 
 
 ### Export Formats
