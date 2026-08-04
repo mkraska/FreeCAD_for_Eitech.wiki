@@ -26,7 +26,7 @@ Features of viewers:
   - Display of surface edges (some viewers can't do that). Some viewers offer suppression of edge below a certain surface angle.
   - Ambient occlusion 
 
-#### Autodesk Viewer
+#### Autodesk Viewer 
 
 This is a web service with data upload meant for CAD file viewing and sharing. It requires a registration. Uploaded files are stored for a limited time. The viewer can display STEP and glTF (glb). In the latter case no ambient occlusion is available, but the instance colors are correct.
 
@@ -34,13 +34,22 @@ Screenshot from Autodesk Viewer with edge rendering and ambient occlusion (STEP 
 
 <img width="500" height="400" alt="grafik" src="https://github.com/user-attachments/assets/e0d60f8a-489b-42c0-8724-c7b3420434d5" />
 
+#### eDrawings (Dassault)
+
+[eDrawings](https://www.edrawingsviewer.com/) is a local application provided by Dassault. It requires registration. It can display STEP and STL
+
 #### CAD Assistant
 
-[CAD Assistant](https://www.opencascade.com/products/cad-assistant/) is a locally installed application.
+[CAD Assistant](https://www.opencascade.com/products/cad-assistant/) is a locally installed application. It has no ambient occlusion
 
 Screenshot from CAD Assistant in view mode "Shaded with Edges" (glb file):
 
 <img width="500" height="420" alt="grafik" src="https://github.com/user-attachments/assets/ef7b041f-4c50-4b81-92f1-6a8e205a24eb" />
+
+
+| Feature | CAD assistant | Open 3D viewer | Autodesk Viewer | eDrawings | 
+|---------|---------      |---------       |---------        | --------- | 
+| glb     | OK            | OK             | OK              | OK        |     
 
 
 ### Export Formats
@@ -53,7 +62,11 @@ This format can be displayed in browsers, some of them support it natively. Free
 
 This is a standard CAD exchange format with mature exporter from Freecad.
 
-| Model | X3D | glb | STEP |
-| ---   | --- | --- | ---  |
-| C12   | 10  | 4.3 | 14.3 |
+#### IGES
+
+Another established CAD file format. Colors aren't exported correctly by Freecad.
+
+| Model | X3D | glb | STEP | IGES | STL |
+| ---   | --- | --- | ---  | ---  | --- |
+| C12   | 10  | 4.3 | 14.3 | 52   | 45  |
 
