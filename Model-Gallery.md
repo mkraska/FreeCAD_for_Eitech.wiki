@@ -1,11 +1,14 @@
-For each model we provide a link to an interactive X3D model, which can be displayed with most decent browsers. The thumbnails point to static screenshots.
-Note that due to a FreeCAD bug the colors in X3D export aren't correct.
+For each model we provide links to one or more 3D models which open in the [Online 3D viewer](https://3dviewer.net/index.html). The thumbnails point to static screenshots.
 
 Navigation in the interactive models:
  
 * Left mouse button: Rotate
 * Middle mouse button: Pan
-* Right mouse button: Zoom
+* Mouse wheel: Zoom
+
+You might want to switch edge display on and adjust the threshold for the angle between adjacent faces.
+
+<img width="521" height="461" alt="grafik" src="https://github.com/user-attachments/assets/2570e82c-1fe0-48b9-a749-a347a0eeb246" />
 
 
 ### GDR Legacy Sets
