@@ -12,7 +12,9 @@ You might want to switch edge display on and adjust the threshold for the angle 
 
 
 ### GDR Legacy Sets
-- [C07 Truck](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/Auflieger-Assembly.xhtml)
+
+- [C07 Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20unten.glb)
+- [C07 Truck, elevated dumper](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20oben.glb)
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_36_06-Auflieger%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_36_06-Auflieger%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_47_09-Auflieger%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_47_09-Auflieger%20_%201_.png" height="120"></a>
