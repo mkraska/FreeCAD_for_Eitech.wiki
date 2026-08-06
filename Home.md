@@ -8,6 +8,8 @@
 
 [[Inserting Nuts and Bolts]]
 
+[[How Bolts Are Made]]
+
 [[Bill of Materials]]
 
 [[Editing Joints]]
