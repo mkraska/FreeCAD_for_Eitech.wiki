@@ -23,9 +23,11 @@ You might want to switch edge display on and adjust the threshold for the angle 
 
 - [C09 Tank Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C09%20Tank%20Truck/C09.glb)
 
-  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_19_11-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_19_11-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
-
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_21_15-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_21_15-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_31_35-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_31_35-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_32_47-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_32_47-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
+  <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
 
 - [C12 Tractor](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C12%20Tractor/Traktor%20mit%20Anh%C3%A4nger.glb)
 
