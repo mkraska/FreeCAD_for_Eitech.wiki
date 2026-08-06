@@ -13,8 +13,7 @@ You might want to switch edge display on and adjust the threshold for the angle 
 
 ### GDR Legacy Sets
 
-- [C07 Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20unten.glb)
-- [C07 Truck, elevated dumper](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20oben.glb)
+- [C07 Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20unten.glb), [elevated dumper](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C07%20Truck/Auflieger%20oben.glb)
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_36_06-Auflieger%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_36_06-Auflieger%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_47_09-Auflieger%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_47_09-Auflieger%20_%201_.png" height="120"></a>
@@ -70,7 +69,7 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/2026-05-24%2023_42_46-_%20Zusammenbau_Seilmakro%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/2026-05-24%2023_42_46-_%20Zusammenbau_Seilmakro%20-%20FreeCAD%201.1.1.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/2026-05-24%2023_43_50-_%20Zusammenbau_Seilmakro%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C18%20Crane/2026-05-24%2023_43_50-_%20Zusammenbau_Seilmakro%20-%20FreeCAD%201.1.1.png" height="120"></a>
 
-- [C301 Truck, pimped model with additional parts](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/Fahrzeug-Assembly.xhtml)
+- [C301 Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Eitech%20C301%20Lorry/Fahrzeug.glb), [modified position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Eitech%20C301%20Lorry/Fahrzeug%202.glb), pimped model with additional parts
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2001_47_20-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2001_47_20-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2001_50_33-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2001_50_33-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" height="120"></a>
