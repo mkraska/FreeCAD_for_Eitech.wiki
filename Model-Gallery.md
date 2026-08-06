@@ -36,7 +36,9 @@ Navigation in the interactive models:
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" height="120"></a>
 
-- [Orsta Modelltechnik: Pneumatic Excavator (freestyle)](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20gestreckt.xhtml)  with Märklin and Plasticon parts (The colors in the X3D-model are incorrect due to a FreeCAD bug).
+- **Orsta Modelltechnik: Pneumatic Excavator (freestyle)** with alien parts.
+  - [All controls in rear position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger_HHH.glb) 
+  - [All controls in front position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger_VVV.glb) 
 
   <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20HHV.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20HHV.png" height="120"></a>
   <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20unten.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20unten.png" height="120"></a>
