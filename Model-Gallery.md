@@ -39,9 +39,7 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_02_57-Traktor%20mit%20Anhänger%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_02_57-Traktor%20mit%20Anhänger%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_09_23-Anhänger%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_09_23-Anhänger%20-%20FreeCAD%201.1.1.png" height="120"></a>
 
-- [C13 Tractor](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/Traktor-Assembly-dev.xhtml) (The colors in the X3D-model are incorrect due to a FreeCAD bug).
-
-https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C13%20Tractor/Traktor.glb
+- [C13 Tractor](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C13%20Tractor/Traktor%20OO.glb), [same with shovel down](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C13%20Tractor/Traktor.glb) 
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" height="120"></a>
