@@ -29,7 +29,7 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_32_47-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_32_47-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_16_33-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
 
-- [C12 Tractor](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C12%20Tractor/Traktor%20mit%20Anh%C3%A4nger.glb)
+- [C12 Tractor](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C13%20Tractor/Traktor.glb), [upper position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C13%20Tractor/Traktor%20OO.glb)
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_45_55-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_45_55-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_47_38-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-21%2018_47_38-Traktor%20_%201_.png" height="120"></a>
@@ -40,6 +40,8 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_09_23-Anhänger%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C12%20Tractor/2026-06-23%2001_09_23-Anhänger%20-%20FreeCAD%201.1.1.png" height="120"></a>
 
 - [C13 Tractor](https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/Traktor-Assembly-dev.xhtml) (The colors in the X3D-model are incorrect due to a FreeCAD bug).
+
+https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C13%20Tractor/Traktor.glb
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_56_32-Greenshot.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2011_57_12-Greenshot.png" height="120"></a>
