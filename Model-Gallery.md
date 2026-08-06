@@ -3,7 +3,7 @@ For each model we provide links to one or more 3D models which open in the [Onli
 Navigation in the interactive models:
  
 * Left mouse button: Rotate
-* Middle mouse button: Pan
+* Middle or right mouse button: Pan
 * Mouse wheel: Zoom
 
 You might want to switch edge display on and adjust the threshold for the angle between adjacent faces.
