@@ -1,4 +1,4 @@
-Steps to create a bolt in FreeCAD:
+There is more than one way to do it. One of them is outlined here. Objective is to have a lightweight model still looking realistic when zooming in. It is not meant to actually reflect the standard geometry or being fit for 3D printing.
 
 - Create a cylinder and add a chamfer to the tip
 
