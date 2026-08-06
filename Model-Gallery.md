@@ -8,7 +8,7 @@ Navigation in the interactive models:
 
 You might want to switch edge display on and adjust the threshold for the angle between adjacent faces.
 
-<img width="521" height="461" alt="grafik" src="https://github.com/user-attachments/assets/2570e82c-1fe0-48b9-a749-a347a0eeb246" />
+<img height="150" alt="grafik" src="https://github.com/user-attachments/assets/2570e82c-1fe0-48b9-a749-a347a0eeb246" />
 
 
 ### GDR Legacy Sets
