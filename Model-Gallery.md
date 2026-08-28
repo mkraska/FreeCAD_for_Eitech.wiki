@@ -48,6 +48,11 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" height="120"></a>
 
+- [C21 Spacecraft](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C21%20Spacecraft/Gleiter.glb) This set never made it to the toy shops in East Germany.
+
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_28_11-Gleiter%20_%201.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_28_11-Gleiter%20_%201.png" height="120"></a>
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_29_28-Gleiter%20_%201.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_29_28-Gleiter%20_%201.png" height="120"></a>
+
 - **Orsta Modelltechnik: Pneumatic Excavator (freestyle)** with alien parts. [Controls in rear position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger_HHH.glb), [Controls in front position](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger_VVV.glb) 
 
   <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20HHV.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20with%20Orsta%20Modelltechnik/Bagger%20HHV.png" height="120"></a>
