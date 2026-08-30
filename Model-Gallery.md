@@ -48,6 +48,12 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_08_07-Traktor%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C13%20Tractor/2026-07-04%2012_10_27-Traktor%20_%201_.png" height="120"></a>
 
+- [C20 Helicopter](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C20%20Helicopter/Hubschrauber.glb)
+
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_23_22-Hubschrauber%20_%201_.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_23_22-Hubschrauber%20_%201_.png" height="120"></a>
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_31_21-Hubschrauber%20_%201_.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_31_21-Hubschrauber%20_%201_.png" height="120"></a>
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_33_30-Hubschrauber%20_%201_.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C20%20Helicopter/2026-08-31%2000_33_30-Hubschrauber%20_%201_.png" height="120"></a>
+
 - [C21 Spacecraft](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C21%20Spacecraft/Gleiter.glb) This set never made it to the toy shops in East Germany.
 
   <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_28_11-Gleiter%20_%201.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Construction%20C21%20Spacecraft/2026-08-29%2000_28_11-Gleiter%20_%201.png" height="120"></a>
