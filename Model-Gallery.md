@@ -20,6 +20,11 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_51_36-LKW02%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_51_36-LKW02%20_%201_.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_54_39-LKW02%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C07%20Truck/2026-07-01%2018_54_39-LKW02%20_%201_.png" height="120"></a>
 
+- [C08 Small Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C08%20Small%20Truck/C08%20DDR.glb)
+
+  <a href="https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/refs/heads/main/Models/Construction%20C08%20Small%20Truck/01.png" target="_blank"><img src="https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/refs/heads/main/Models/Construction%20C08%20Small%20Truck/01.png" height="120"></a>
+  <a href="https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/refs/heads/main/Models/Construction%20C08%20Small%20Truck/02.png" target="_blank"><img src="https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/refs/heads/main/Models/Construction%20C08%20Small%20Truck/02.png" height="120"></a>
+
 - [C09 Tank Truck](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Construction%20C09%20Tank%20Truck/C09.glb)
 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_19_11-Gestell%20mit%20Schrauben%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Construction%20C09%20Tank%20Truck/2026-07-08%2001_19_11-Gestell%20mit%20Schrauben%20_%201_.png" height="120"></a>
