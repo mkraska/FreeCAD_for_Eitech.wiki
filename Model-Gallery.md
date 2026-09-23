@@ -99,3 +99,10 @@ You might want to switch edge display on and adjust the threshold for the angle 
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2002_27_55-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-03%2002_27_55-_%20Fahrzeug%20-%20FreeCAD%201.1.1.png" height="120"></a>
   <a href="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-04%2016_50_26-Fahrzeug%20_%201_.png" target="_blank"><img src="https://mkraska.github.io/FreeCAD_for_Eitech/Models/Eitech%20C301%20Lorry/2026-06-04%2016_50_26-Fahrzeug%20_%201_.png" height="120"></a>
 
+Set-Independent Freestyle Models
+
+- [Excavator Mini Model](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Excavator%20Mini%20Model/Minibagger.glb)
+
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20der%20Seite.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20der%20Seite.png" height="120"></a>
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20oben.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20oben.png" height="120"></a>
+  <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20oben.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Excavator%20Mini%20Model/Minibagger%20von%20oben.png" height="120"></a>
