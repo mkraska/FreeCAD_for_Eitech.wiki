@@ -12,6 +12,6 @@
   <a href="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Niederbordwagen/von%20unten.png" target="_blank"><img src="https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Niederbordwagen/von%20unten.png" height="120"></a>
 
   - [Complete side down](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Niederbordwagen/Wagen%20Seite%20offen.glb)
-  - [All sides and ends down](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Niederbordwagen/[Wagen.glb](https://github.com/mkraska/FreeCAD_for_Eitech/blob/main/Models/Niederbordwagen/Wagen%20alles%20offen.glb))
+  - [All sides and ends down](https://3dviewer.net/#model=https://raw.githubusercontent.com/mkraska/FreeCAD_for_Eitech/main/Models/Niederbordwagen/Wagen%20alles%20offen.glb)
 
 
