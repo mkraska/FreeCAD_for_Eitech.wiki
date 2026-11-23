@@ -10,6 +10,7 @@ You might want to switch edge display on and adjust the threshold for the angle 
 
 <img height="150" alt="grafik" src="https://github.com/user-attachments/assets/2570e82c-1fe0-48b9-a749-a347a0eeb246" />
 
+[[Set-independent Freestyle Models]]
 
 ### GDR Legacy Sets
 
